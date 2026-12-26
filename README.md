@@ -1,6 +1,8 @@
 # exact-set-cover-entry-20261225
 
-[![make.fun](https://make.fun/badge/rendelsu/exact-set-cover-entry-20261225.svg)](https://make.fun/c/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
+[![make.fun · u-luna-dev-exact-set-cover-benchmark-python-1efc1918](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
+[![rank](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/rendelsu/exact-set-cover-entry-20261225/rank.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
+[![reward](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/rendelsu/exact-set-cover-entry-20261225/reward.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
 
 Exact minimum set cover for batches of instances (universe up to 40
 elements, up to 64 subsets), in pure Python 3.13 standard library.
